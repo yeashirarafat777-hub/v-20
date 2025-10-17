@@ -1,0 +1,27 @@
+/* Add these styles for smooth animations */
+section > div > div {
+  transform: translateY(30px);
+}
+
+.animate-fade-in-up {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Smooth transitions for all animated elements */
+* {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Mobile responsiveness improvements */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
